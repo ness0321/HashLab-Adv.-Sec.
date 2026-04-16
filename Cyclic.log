@@ -1,0 +1,32 @@
+Testing Cyclic ONLY...
+-------------------------------------------------------------------------------
+--- Testing StudentHash (The best hash algorithm ever written!)
+
+[[[ Keyset 'Cyclic' Tests ]]]
+
+Keyset 'Cyclic' - 8 cycles of 4 bytes - 10000000 keys
+Testing collisions   - Expected 11641.53, actual 46397.00 ( 3.99x) !!!!! 
+Testing distribution - Worst bias is the  20-bit window at bit   8 - 0.101%
+
+Keyset 'Cyclic' - 8 cycles of 5 bytes - 10000000 keys
+Testing collisions   - Expected 11641.53, actual 46483.00 ( 3.99x) !!!!! 
+Testing distribution - Worst bias is the  20-bit window at bit   5 - 0.085%
+
+Keyset 'Cyclic' - 8 cycles of 6 bytes - 10000000 keys
+Testing collisions   - Expected 11641.53, actual 46960.00 ( 4.03x) !!!!! 
+Testing distribution - Worst bias is the  20-bit window at bit   0 - 0.090%
+
+Keyset 'Cyclic' - 8 cycles of 7 bytes - 10000000 keys
+Testing collisions   - Expected 11641.53, actual 45949.00 ( 3.95x) !!!!! 
+Testing distribution - Worst bias is the  20-bit window at bit  27 - 0.099%
+
+Keyset 'Cyclic' - 8 cycles of 8 bytes - 10000000 keys
+Testing collisions   - Expected 11641.53, actual 46316.00 ( 3.98x) !!!!! 
+Testing distribution - Worst bias is the  20-bit window at bit  18 - 0.093%
+
+*********FAIL*********
+
+
+Input vcode 0xe7a17aba, Output vcode 0xb7398718, Result vcode 0x00000001
+Verification value is 0x00000001 - Testing took 77.059174 seconds
+-------------------------------------------------------------------------------

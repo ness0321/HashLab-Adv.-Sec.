@@ -1,0 +1,78 @@
+Testing Window ONLY...
+-------------------------------------------------------------------------------
+--- Testing StudentHash (The best hash algorithm ever written!)
+
+[[[ Keyset 'Window' Tests ]]]
+
+Keyset 'Windowed' -  64-bit key,  20-bit window - 64 tests, 1048576 keys per test
+Window at   0 - Testing collisions   - Expected   128.00, actual   383.00 ( 2.99x) !!!!! 
+Window at   1 - Testing collisions   - Expected   128.00, actual   393.00 ( 3.07x) !!!!! 
+Window at   2 - Testing collisions   - Expected   128.00, actual   380.00 ( 2.97x) !!!!! 
+Window at   3 - Testing collisions   - Expected   128.00, actual   386.00 ( 3.02x) !!!!! 
+Window at   4 - Testing collisions   - Expected   128.00, actual   419.00 ( 3.27x) !!!!! 
+Window at   5 - Testing collisions   - Expected   128.00, actual   374.00 ( 2.92x) !!!!! 
+Window at   6 - Testing collisions   - Expected   128.00, actual   393.00 ( 3.07x) !!!!! 
+Window at   7 - Testing collisions   - Expected   128.00, actual   352.00 ( 2.75x) !!!!! 
+Window at   8 - Testing collisions   - Expected   128.00, actual   364.00 ( 2.84x) !!!!! 
+Window at   9 - Testing collisions   - Expected   128.00, actual   361.00 ( 2.82x) !!!!! 
+Window at  10 - Testing collisions   - Expected   128.00, actual   399.00 ( 3.12x) !!!!! 
+Window at  11 - Testing collisions   - Expected   128.00, actual   408.00 ( 3.19x) !!!!! 
+Window at  12 - Testing collisions   - Expected   128.00, actual   352.00 ( 2.75x) !!!!! 
+Window at  13 - Testing collisions   - Expected   128.00, actual   419.00 ( 3.27x) !!!!! 
+Window at  14 - Testing collisions   - Expected   128.00, actual   478.00 ( 3.73x) !!!!! 
+Window at  15 - Testing collisions   - Expected   128.00, actual   487.00 ( 3.80x) !!!!! 
+Window at  16 - Testing collisions   - Expected   128.00, actual   546.00 ( 4.27x) !!!!! 
+Window at  17 - Testing collisions   - Expected   128.00, actual   567.00 ( 4.43x) !!!!! 
+Window at  18 - Testing collisions   - Expected   128.00, actual   578.00 ( 4.52x) !!!!! 
+Window at  19 - Testing collisions   - Expected   128.00, actual   523.00 ( 4.09x) !!!!! 
+Window at  20 - Testing collisions   - Expected   128.00, actual   565.00 ( 4.41x) !!!!! 
+Window at  21 - Testing collisions   - Expected   128.00, actual   552.00 ( 4.31x) !!!!! 
+Window at  22 - Testing collisions   - Expected   128.00, actual   562.00 ( 4.39x) !!!!! 
+Window at  23 - Testing collisions   - Expected   128.00, actual   521.00 ( 4.07x) !!!!! 
+Window at  24 - Testing collisions   - Expected   128.00, actual   537.00 ( 4.20x) !!!!! 
+Window at  25 - Testing collisions   - Expected   128.00, actual   486.00 ( 3.80x) !!!!! 
+Window at  26 - Testing collisions   - Expected   128.00, actual   524.00 ( 4.09x) !!!!! 
+Window at  27 - Testing collisions   - Expected   128.00, actual   464.00 ( 3.63x) !!!!! 
+Window at  28 - Testing collisions   - Expected   128.00, actual   547.00 ( 4.27x) !!!!! 
+Window at  29 - Testing collisions   - Expected   128.00, actual   553.00 ( 4.32x) !!!!! 
+Window at  30 - Testing collisions   - Expected   128.00, actual   654.00 ( 5.11x) !!!!! 
+Window at  31 - Testing collisions   - Expected   128.00, actual   388.00 ( 3.03x) !!!!! 
+Window at  32 - Testing collisions   - Expected   128.00, actual   361.00 ( 2.82x) !!!!! 
+Window at  33 - Testing collisions   - Expected   128.00, actual   362.00 ( 2.83x) !!!!! 
+Window at  34 - Testing collisions   - Expected   128.00, actual   389.00 ( 3.04x) !!!!! 
+Window at  35 - Testing collisions   - Expected   128.00, actual   384.00 ( 3.00x) !!!!! 
+Window at  36 - Testing collisions   - Expected   128.00, actual   349.00 ( 2.73x) !!!!! 
+Window at  37 - Testing collisions   - Expected   128.00, actual   387.00 ( 3.02x) !!!!! 
+Window at  38 - Testing collisions   - Expected   128.00, actual   400.00 ( 3.13x) !!!!! 
+Window at  39 - Testing collisions   - Expected   128.00, actual   437.00 ( 3.41x) !!!!! 
+Window at  40 - Testing collisions   - Expected   128.00, actual   453.00 ( 3.54x) !!!!! 
+Window at  41 - Testing collisions   - Expected   128.00, actual   368.00 ( 2.88x) !!!!! 
+Window at  42 - Testing collisions   - Expected   128.00, actual   387.00 ( 3.02x) !!!!! 
+Window at  43 - Testing collisions   - Expected   128.00, actual   358.00 ( 2.80x) !!!!! 
+Window at  44 - Testing collisions   - Expected   128.00, actual   353.00 ( 2.76x) !!!!! 
+Window at  45 - Testing collisions   - Expected   128.00, actual   470.00 ( 3.67x) !!!!! 
+Window at  46 - Testing collisions   - Expected   128.00, actual   477.00 ( 3.73x) !!!!! 
+Window at  47 - Testing collisions   - Expected   128.00, actual   464.00 ( 3.63x) !!!!! 
+Window at  48 - Testing collisions   - Expected   128.00, actual   532.00 ( 4.16x) !!!!! 
+Window at  49 - Testing collisions   - Expected   128.00, actual   509.00 ( 3.98x) !!!!! 
+Window at  50 - Testing collisions   - Expected   128.00, actual   531.00 ( 4.15x) !!!!! 
+Window at  51 - Testing collisions   - Expected   128.00, actual   529.00 ( 4.13x) !!!!! 
+Window at  52 - Testing collisions   - Expected   128.00, actual   454.00 ( 3.55x) !!!!! 
+Window at  53 - Testing collisions   - Expected   128.00, actual   533.00 ( 4.16x) !!!!! 
+Window at  54 - Testing collisions   - Expected   128.00, actual   484.00 ( 3.78x) !!!!! 
+Window at  55 - Testing collisions   - Expected   128.00, actual   478.00 ( 3.73x) !!!!! 
+Window at  56 - Testing collisions   - Expected   128.00, actual   492.00 ( 3.84x) !!!!! 
+Window at  57 - Testing collisions   - Expected   128.00, actual   513.00 ( 4.01x) !!!!! 
+Window at  58 - Testing collisions   - Expected   128.00, actual   510.00 ( 3.98x) !!!!! 
+Window at  59 - Testing collisions   - Expected   128.00, actual   511.00 ( 3.99x) !!!!! 
+Window at  60 - Testing collisions   - Expected   128.00, actual   456.00 ( 3.56x) !!!!! 
+Window at  61 - Testing collisions   - Expected   128.00, actual   458.00 ( 3.58x) !!!!! 
+Window at  62 - Testing collisions   - Expected   128.00, actual   439.00 ( 3.43x) !!!!! 
+Window at  63 - Testing collisions   - Expected   128.00, actual   496.00 ( 3.88x) !!!!! 
+Window at  64 - Testing collisions   - Expected   128.00, actual   383.00 ( 2.99x) !!!!! 
+*********FAIL*********
+
+
+Input vcode 0x72bc776c, Output vcode 0xf5968844, Result vcode 0x00000001
+Verification value is 0x00000001 - Testing took 32.430858 seconds
+-------------------------------------------------------------------------------

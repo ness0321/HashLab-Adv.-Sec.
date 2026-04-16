@@ -1,0 +1,48 @@
+Testing Permutation ONLY...
+-------------------------------------------------------------------------------
+--- Testing StudentHash (The best hash algorithm ever written!)
+
+[[[ Keyset 'Combination Lowbits' Tests ]]]
+
+Keyset 'Combination' - up to 8 blocks from a set of 8 - 19173960 keys
+Testing collisions   - Expected 42799.01, actual 169816.00 ( 3.97x) !!!!! 
+Testing distribution - Worst bias is the  20-bit window at bit  17 - 0.083%
+
+*********FAIL*********
+
+[[[ Keyset 'Combination Highbits' Tests ]]]
+
+Keyset 'Combination' - up to 8 blocks from a set of 8 - 19173960 keys
+Testing collisions   - Expected 42799.01, actual 169798.00 ( 3.97x) !!!!! 
+Testing distribution - Worst bias is the  20-bit window at bit  18 - 0.081%
+
+*********FAIL*********
+
+[[[ Keyset 'Combination 0x8000000' Tests ]]]
+
+Keyset 'Combination' - up to 20 blocks from a set of 2 - 2097150 keys
+Testing collisions   - Expected   512.00, actual  1980.00 ( 3.87x) !!!!! 
+Testing distribution - Worst bias is the  18-bit window at bit  10 - 0.102%
+
+*********FAIL*********
+
+[[[ Keyset 'Combination 0x0000001' Tests ]]]
+
+Keyset 'Combination' - up to 20 blocks from a set of 2 - 2097150 keys
+Testing collisions   - Expected   512.00, actual  2082.00 ( 4.07x) !!!!! 
+Testing distribution - Worst bias is the  18-bit window at bit  10 - 0.120%
+
+*********FAIL*********
+
+[[[ Keyset 'Combination Hi-Lo' Tests ]]]
+
+Keyset 'Combination' - up to 6 blocks from a set of 15 - 12204240 keys
+Testing collisions   - Expected 17339.30, actual 68865.00 ( 3.97x) !!!!! 
+Testing distribution - Worst bias is the  20-bit window at bit   7 - 0.099%
+
+*********FAIL*********
+
+
+Input vcode 0xc2a1f771, Output vcode 0x5188d379, Result vcode 0x00000001
+Verification value is 0x00000001 - Testing took 70.282738 seconds
+-------------------------------------------------------------------------------

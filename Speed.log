@@ -1,0 +1,52 @@
+Testing Speed ONLY...
+-------------------------------------------------------------------------------
+--- Testing StudentHash (The best hash algorithm ever written!)
+
+[[[ Speed Tests ]]]
+
+Bulk speed test - 262144-byte keys
+Alignment  0 -  0.402 bytes/cycle - 1149.05 MiB/sec @ 3 ghz
+Alignment  1 -  0.429 bytes/cycle - 1226.91 MiB/sec @ 3 ghz
+Alignment  2 -  0.418 bytes/cycle - 1197.18 MiB/sec @ 3 ghz
+Alignment  3 -  0.399 bytes/cycle - 1141.79 MiB/sec @ 3 ghz
+Alignment  4 -  0.397 bytes/cycle - 1136.36 MiB/sec @ 3 ghz
+Alignment  5 -  0.459 bytes/cycle - 1314.23 MiB/sec @ 3 ghz
+Alignment  6 -  0.430 bytes/cycle - 1229.03 MiB/sec @ 3 ghz
+Alignment  7 -  0.424 bytes/cycle - 1213.99 MiB/sec @ 3 ghz
+
+Small key speed test -    1-byte keys -    49.31 cycles/hash
+Small key speed test -    2-byte keys -    41.34 cycles/hash
+Small key speed test -    3-byte keys -   365.55 cycles/hash
+Small key speed test -    4-byte keys -    46.49 cycles/hash
+Small key speed test -    5-byte keys -    46.03 cycles/hash
+Small key speed test -    6-byte keys -   223.44 cycles/hash
+Small key speed test -    7-byte keys -    52.52 cycles/hash
+Small key speed test -    8-byte keys -    68.16 cycles/hash
+Small key speed test -    9-byte keys -   499.13 cycles/hash
+Small key speed test -   10-byte keys -    61.42 cycles/hash
+Small key speed test -   11-byte keys -    63.91 cycles/hash
+Small key speed test -   12-byte keys -   695.82 cycles/hash
+Small key speed test -   13-byte keys -    64.60 cycles/hash
+Small key speed test -   14-byte keys -    69.40 cycles/hash
+Small key speed test -   15-byte keys -   297.47 cycles/hash
+Small key speed test -   16-byte keys -    78.26 cycles/hash
+Small key speed test -   17-byte keys -    95.75 cycles/hash
+Small key speed test -   18-byte keys -    72.63 cycles/hash
+Small key speed test -   19-byte keys -    73.56 cycles/hash
+Small key speed test -   20-byte keys -    80.06 cycles/hash
+Small key speed test -   21-byte keys -    83.63 cycles/hash
+Small key speed test -   22-byte keys -    85.98 cycles/hash
+Small key speed test -   23-byte keys -    86.98 cycles/hash
+Small key speed test -   24-byte keys -    82.07 cycles/hash
+Small key speed test -   25-byte keys -    94.17 cycles/hash
+Small key speed test -   26-byte keys -    91.79 cycles/hash
+Small key speed test -   27-byte keys -    90.05 cycles/hash
+Small key speed test -   28-byte keys -   106.33 cycles/hash
+Small key speed test -   29-byte keys -   100.57 cycles/hash
+Small key speed test -   30-byte keys -   101.54 cycles/hash
+Small key speed test -   31-byte keys -    91.21 cycles/hash
+
+
+Input vcode 0x00000001, Output vcode 0x00000001, Result vcode 0x00000001
+Verification value is 0x00000001 - Testing took 37.185512 seconds
+-------------------------------------------------------------------------------

@@ -1,0 +1,27 @@
+Testing Avalanche ONLY...
+-------------------------------------------------------------------------------
+--- Testing StudentHash (The best hash algorithm ever written!)
+
+[[[ Avalanche Tests ]]]
+
+Testing  32-bit keys ->  32-bit hashes,   300000 reps.......... worst bias is 0.663333%
+Testing  40-bit keys ->  32-bit hashes,   300000 reps.......... worst bias is 0.562667%
+Testing  48-bit keys ->  32-bit hashes,   300000 reps.......... worst bias is 0.578667%
+Testing  56-bit keys ->  32-bit hashes,   300000 reps.......... worst bias is 0.634000%
+Testing  64-bit keys ->  32-bit hashes,   300000 reps.......... worst bias is 0.613333%
+Testing  72-bit keys ->  32-bit hashes,   300000 reps.......... worst bias is 0.693333%
+Testing  80-bit keys ->  32-bit hashes,   300000 reps.......... worst bias is 0.672667%
+Testing  88-bit keys ->  32-bit hashes,   300000 reps.......... worst bias is 0.692000%
+Testing  96-bit keys ->  32-bit hashes,   300000 reps.......... worst bias is 0.711333%
+Testing 104-bit keys ->  32-bit hashes,   300000 reps.......... worst bias is 0.691333%
+Testing 112-bit keys ->  32-bit hashes,   300000 reps.......... worst bias is 0.706667%
+Testing 120-bit keys ->  32-bit hashes,   300000 reps.......... worst bias is 0.775333%
+Testing 128-bit keys ->  32-bit hashes,   300000 reps.......... worst bias is 0.669333%
+Testing 136-bit keys ->  32-bit hashes,   300000 reps.......... worst bias is 0.691333%
+Testing 144-bit keys ->  32-bit hashes,   300000 reps.......... worst bias is 0.636000%
+Testing 152-bit keys ->  32-bit hashes,   300000 reps.......... worst bias is 0.722000%
+
+
+Input vcode 0x9e4a4c1b, Output vcode 0xe1032680, Result vcode 0x00000001
+Verification value is 0x00000001 - Testing took 133.707868 seconds
+-------------------------------------------------------------------------------

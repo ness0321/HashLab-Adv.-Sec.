@@ -1,0 +1,32 @@
+Testing TwoBytes ONLY...
+-------------------------------------------------------------------------------
+--- Testing StudentHash (The best hash algorithm ever written!)
+
+[[[ Keyset 'TwoBytes' Tests ]]]
+
+Keyset 'TwoBytes' - up-to-4-byte keys, 652545 total keys
+Testing collisions   - Expected    49.57, actual   167.00 ( 3.37x) !!!!! 
+Testing distribution - Worst bias is the  16-bit window at bit   4 - 0.108%
+
+Keyset 'TwoBytes' - up-to-8-byte keys, 5471025 total keys
+Testing collisions   - Expected  3484.56, actual 13828.00 ( 3.97x) !!!!! 
+Testing distribution - Worst bias is the  20-bit window at bit  17 - 0.118%
+
+Keyset 'TwoBytes' - up-to-12-byte keys, 18616785 total keys
+Testing collisions   - Expected 40347.77, actual 159614.00 ( 3.96x) !!!!! 
+Testing distribution - Worst bias is the  20-bit window at bit   0 - 0.086%
+
+Keyset 'TwoBytes' - up-to-16-byte keys, 44251425 total keys
+Testing collisions   - Expected 227963.15, actual 899389.00 ( 3.95x) !!!!! 
+Testing distribution - Worst bias is the  20-bit window at bit  17 - 0.080%
+
+Keyset 'TwoBytes' - up-to-20-byte keys, 86536545 total keys
+Testing collisions   - Expected 871784.70, actual 3397094.00 ( 3.90x) !!!!! 
+Testing distribution - Worst bias is the  20-bit window at bit   9 - 0.076%
+
+*********FAIL*********
+
+
+Input vcode 0x0d448208, Output vcode 0xef4188e4, Result vcode 0x00000001
+Verification value is 0x00000001 - Testing took 156.987482 seconds
+-------------------------------------------------------------------------------

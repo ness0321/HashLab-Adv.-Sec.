@@ -1,0 +1,93 @@
+[?2004h[01;32methan@EthansG16[00m:[01;34m~/hashingLab/hashlab-master/hashlab-master/src[00m$ ./ParallelHash.sh 
+[?2004lThis script will run all tests EXCEPT 'Speed' in parallel!
+Tests are: Speed Avalanche BIC Cyclic TwoBytes Diff DiffDist Sparse Permutation Window Zeroes
+
+If you want to run a specific test, press ^c and instead run:
+./smhasher StudentHash HASHNAME
+
+Remember to run './smhasher StudentHash Speed' when you aren't running any
+other tests to get an accurate Speed result!
+
+All tests will be stored in log/TESTNAME.log
+
+========================================================================
+WARNING: These tests will SEVERELY degrade your computer's performance!
+Press ^C within 5 seconds to stop the tests!
+If you stop the test prematurely, run 'killall smhasher' to stop tests.
+========================================================================
+Starting test in 5 seconds... (press ^c to abort)
+Starting test in 4 seconds... (press ^c to abort)
+Starting test in 3 seconds... (press ^c to abort)
+Starting test in 2 seconds... (press ^c to abort)
+Starting test in 1 seconds... (press ^c to abort)
+Killing any existing hashers you own...
+smhasher: no process found
+Removing logs... (^c to quit)
+rm: cannot remove 'log/*': No such file or directory
+Starting all tests...
+Starting test Speed... Starting test Avalanche... Starting test BIC... Starting test Cyclic... Starting test TwoBytes... Starting test Diff... Starting test DiffDist... Starting test Sparse... Starting test Permutation... Starting test Window... Starting test Zeroes... 
+PLEASE NOTE:
+- Check files in log/ or your process list for more information.
+- This script will announce when all tests have completed.
+
+Test running:  -\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\|/-\
+I *think* all jobs are complete, but let me check one more thing...Yep!
+
+Tests complete...
+
+Total elapsed time was 1977 seconds (~32 minutes).
+
+[?2004h[01;32methan@EthansG16[00m:[01;34m~/hashingLab/hashlab-master/hashlab-master/src[00m$ ./smhasher StudentHash speed[K[K[K[K[KSpeed
+[?2004lTesting Speed ONLY...
+-------------------------------------------------------------------------------
+--- Testing StudentHash (The best hash algorithm ever written!)
+
+[[[ Speed Tests ]]]
+
+Bulk speed test - 262144-byte keys
+Alignment  0 -  0.485 bytes/cycle - 1386.48 MiB/sec @ 3 ghz
+Alignment  1 -  0.481 bytes/cycle - 1376.32 MiB/sec @ 3 ghz
+Alignment  2 -  0.481 bytes/cycle - 1376.07 MiB/sec @ 3 ghz
+Alignment  3 -  0.485 bytes/cycle - 1386.69 MiB/sec @ 3 ghz
+Alignment  4 -  0.486 bytes/cycle - 1390.66 MiB/sec @ 3 ghz
+Alignment  5 -  0.481 bytes/cycle - 1376.55 MiB/sec @ 3 ghz
+Alignment  6 -  0.486 bytes/cycle - 1390.01 MiB/sec @ 3 ghz
+Alignment  7 -  0.482 bytes/cycle - 1379.13 MiB/sec @ 3 ghz
+
+Small key speed test -    1-byte keys -    43.36 cycles/hash
+Small key speed test -    2-byte keys -    41.82 cycles/hash
+Small key speed test -    3-byte keys -    44.75 cycles/hash
+Small key speed test -    4-byte keys -    43.68 cycles/hash
+Small key speed test -    5-byte keys -    45.43 cycles/hash
+Small key speed test -    6-byte keys -    48.43 cycles/hash
+Small key speed test -    7-byte keys -    49.00 cycles/hash
+Small key speed test -    8-byte keys -    48.06 cycles/hash
+Small key speed test -    9-byte keys -    52.66 cycles/hash
+Small key speed test -   10-byte keys -    53.99 cycles/hash
+Small key speed test -   11-byte keys -    55.48 cycles/hash
+Small key speed test -   12-byte keys -    55.30 cycles/hash
+Small key speed test -   13-byte keys -    62.50 cycles/hash
+Small key speed test -   14-byte keys -    64.12 cycles/hash
+Small key speed test -   15-byte keys -    64.85 cycles/hash
+Small key speed test -   16-byte keys -    66.96 cycles/hash
+Small key speed test -   17-byte keys -    71.22 cycles/hash
+Small key speed test -   18-byte keys -    72.41 cycles/hash
+Small key speed test -   19-byte keys -    72.45 cycles/hash
+Small key speed test -   20-byte keys -    73.38 cycles/hash
+Small key speed test -   21-byte keys -    78.62 cycles/hash
+Small key speed test -   22-byte keys -    79.12 cycles/hash
+Small key speed test -   23-byte keys -    79.75 cycles/hash
+Small key speed test -   24-byte keys -    80.32 cycles/hash
+Small key speed test -   25-byte keys -    84.27 cycles/hash
+Small key speed test -   26-byte keys -    84.85 cycles/hash
+Small key speed test -   27-byte keys -    86.29 cycles/hash
+Small key speed test -   28-byte keys -    87.73 cycles/hash
+Small key speed test -   29-byte keys -    90.89 cycles/hash
+Small key speed test -   30-byte keys -    93.72 cycles/hash
+Small key speed test -   31-byte keys -    93.91 cycles/hash
+
+
+Input vcode 0x00000001, Output vcode 0x00000001, Result vcode 0x00000001
+Verification value is 0x00000001 - Testing took 18.439806 seconds
+-------------------------------------------------------------------------------
+[?2004h[01;32methan@EthansG16[00m:[01;34m~/hashingLab/hashlab-master/hashlab-master/src[00m$ 

@@ -1,0 +1,15 @@
+Testing Zeroes ONLY...
+-------------------------------------------------------------------------------
+--- Testing StudentHash (The best hash algorithm ever written!)
+
+[[[ Keyset 'Zeroes' Tests ]]]
+
+Keyset 'Zeroes' - 65536 keys
+Testing collisions   - Expected     0.50, actual     0.00 ( 0.00x)
+Testing distribution - Worst bias is the  13-bit window at bit  24 - 0.461%
+
+
+
+Input vcode 0x424334d9, Output vcode 0x88a28d12, Result vcode 0x00000001
+Verification value is 0x00000001 - Testing took 11.122281 seconds
+-------------------------------------------------------------------------------
